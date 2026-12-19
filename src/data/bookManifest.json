@@ -1,0 +1,335 @@
+{
+  "title": "The Life of IShowSpeed",
+  "subtitle": "The Expanded Biography \u2014 From Bond Hill to the World Stage",
+  "author": "Walusimbi Leon",
+  "collection": "SGSS Literary Collection",
+  "license": "CC BY-ND 4.0",
+  "totalWords": 51555,
+  "totalKokoroWords": 51443,
+  "totalChapters": 35,
+  "tts": {
+    "engine": "Kokoro TTS (kokoro==0.9.4)",
+    "voice": "af_heart",
+    "speed": "0.85",
+    "bitrate": "128k"
+  },
+  "parts": [
+    {
+      "part": 1,
+      "filename": "The Life of Ishowspeed Audiobook-part 1.txt",
+      "rawWords": 11817,
+      "kokoroWords": 11847,
+      "chapters": [
+        "Preface: A Note on How This Book Was Written",
+        "Foreword",
+        "Chapter 1: Introduction \u2014 Who is IShowSpeed?",
+        "Chapter 2: Early Life \u2014 Cincinnati, Childhood, and the Nickname \"Speedy\"",
+        "Chapter 3: The Beginning \u2014 First Streams, Ten Viewers, and the Grind",
+        "Chapter 4: Rise to Fame \u2014 100K to 1 Million in Two Months",
+        "Chapter 5: Anatomy of a Moment \u2014 Inside the Algorithm and the Clip Economy"
+      ],
+      "estMinutesAt085": 89.8
+    },
+    {
+      "part": 2,
+      "filename": "The Life of Ishowspeed Audiobook-part 2.txt",
+      "rawWords": 13689,
+      "kokoroWords": 13739,
+      "chapters": [
+        "Chapter 6: The Content \u2014 Gaming, IRL Streams, and Global Tours",
+        "Chapter 7: Music Career \u2014 From \"World Cup\" to the FIFA World Cup Closing Ceremony",
+        "Chapter 8: Personality and Style \u2014 What Makes Speed, Speed",
+        "Chapter 9: The Unbroken Camera \u2014 Live Production, Crew, and the Art of Improvisation",
+        "Chapter 10: Controversies and Challenges \u2014 Bans, Backlash, and Growth",
+        "Chapter 11: Impact on Internet Culture \u2014 How Speed Changed Streaming Forever"
+      ],
+      "estMinutesAt085": 104.1
+    },
+    {
+      "part": 3,
+      "filename": "The Life of Ishowspeed Audiobook-part 3.txt",
+      "rawWords": 12420,
+      "kokoroWords": 12349,
+      "chapters": [
+        "Chapter 12: Crossing Every Border \u2014 Europe, Asia, South America, and Africa",
+        "Chapter 13: Famous Quotes \u2014 62 Iconic Speed Quotes with Context",
+        "Chapter 14: The Riyadh Embrace",
+        "Chapter 15: The Dream That Keeps Running",
+        "Chapter 16: The Hundred Million Club",
+        "Chapter 17: The Architecture of Forever",
+        "Chapter 18: The Weight of a Crown"
+      ],
+      "estMinutesAt085": 93.6
+    },
+    {
+      "part": 4,
+      "filename": "The Life of Ishowspeed Audiobook-part 4.txt",
+      "rawWords": 13441,
+      "kokoroWords": 13508,
+      "chapters": [
+        "Chapter 19: The Tomorrow That Blew Their Minds",
+        "Chapter 20: The Aftermath and the Album",
+        "Chapter 21: The Silence After the Scream",
+        "Chapter 22: Legacy and Future \u2014 Where He's Headed Next",
+        "Chapter 23: The Speed Economy \u2014 Merchandise, Baller League, Wrestling, and Media Power",
+        "Chapter 24: Voices of the Stadium \u2014 Fans, Creators, and Journalists on the Rise",
+        "Chapter 25: The Craft of Endurance \u2014 Health, Rest, and Growing Up Under Floodlights",
+        "Chapter 26: Epilogue \u2014 At Full Velocity",
+        "Appendix A: Timeline of Key Milestones (2005\u20132026)",
+        "Appendix B: Glossary of Streaming and Speed Culture",
+        "Selected Bibliography and Public Sources",
+        "About the Author",
+        "Also by Walusimbi Leon",
+        "Thank You for Reading"
+      ],
+      "estMinutesAt085": 102.3
+    }
+  ],
+  "chapters": [
+    {
+      "id": "sec-1",
+      "part": "FRONT MATTER",
+      "title": "Copyright Page",
+      "wordCount": 175,
+      "excerpt": "The Life of IShowSpeed By Walusimbi Leon Expanded Edition Copyright \u00a9 2026 Walusimbi Leon This work is licensed under the Creative Commons Attribution-NoDerivatives 4.0 International License (CC BY-ND 4.0). You are free to copy and redistribute the material in any medium or..."
+    },
+    {
+      "id": "sec-2",
+      "part": "FRONT MATTER",
+      "title": "Preface: A Note on How This Book Was Written",
+      "wordCount": 239,
+      "excerpt": "A Note on How This Book Was Written This book was written with the help of artificial intelligence. I used AI tools throughout the process, for brainstorming ideas, researching, outlining, drafting passages, editing, and polishing the language, working alongside them the way..."
+    },
+    {
+      "id": "sec-3",
+      "part": "FRONT MATTER",
+      "title": "Foreword",
+      "wordCount": 188,
+      "excerpt": "Every generation produces individuals who defy the conventional pathways to success and forge their own. In the age of the internet, these individuals emerge not from Hollywood studios or recording label offices, but from bedrooms, dorm rooms, and living rooms \u2014 armed..."
+    },
+    {
+      "id": "sec-4",
+      "part": "PART I: From Bond Hill to the Viral Explosion",
+      "title": "Chapter 1: Introduction \u2014 Who is IShowSpeed?",
+      "wordCount": 1324,
+      "excerpt": "There is a particular kind of fame that cannot be manufactured, cannot be bought, cannot be engineered by publicists in boardrooms with mood boards and marketing decks. It is the kind of fame that erupts from raw, unfiltered human energy \u2014 the..."
+    },
+    {
+      "id": "sec-5",
+      "part": "PART I: From Bond Hill to the Viral Explosion",
+      "title": "Chapter 2: Early Life \u2014 Cincinnati, Childhood, and the Nickname \"Speedy\"",
+      "wordCount": 2378,
+      "excerpt": "Bond Hill: The Beginning Darren Jason Watkins Jr. arrived in the world on January 21, 2005, in Cincinnati, Ohio. Cincinnati \u2014 the Queen City, as it is known \u2014 is a place of deep roots and strong communities, a city where neighborhoods..."
+    },
+    {
+      "id": "sec-6",
+      "part": "PART I: From Bond Hill to the Viral Explosion",
+      "title": "Chapter 3: The Beginning \u2014 First Streams, Ten Viewers, and the Grind",
+      "wordCount": 3300,
+      "excerpt": "Registering the Channel In 2016, when Darren Watkins Jr. was just eleven years old, he registered a YouTube channel called \"IShowSpeed.\" The name was a nod to his childhood nickname, reimagined for the digital age. The channel was created with the same..."
+    },
+    {
+      "id": "sec-7",
+      "part": "PART I: From Bond Hill to the Viral Explosion",
+      "title": "Chapter 4: Rise to Fame \u2014 100K to 1 Million in Two Months",
+      "wordCount": 2625,
+      "excerpt": "The Explosion There are fast rises in the entertainment world, and then there is what happened to IShowSpeed in the spring of 2021. In April, the channel hit 100,000 subscribers \u2014 a milestone that, for most creators, represents years of dedicated work...."
+    },
+    {
+      "id": "sec-8",
+      "part": "PART I: From Bond Hill to the Viral Explosion",
+      "title": "Chapter 5: Anatomy of a Moment \u2014 Inside the Algorithm and the Clip Economy",
+      "wordCount": 1649,
+      "excerpt": "The Architecture of Modern Attention To understand why IShowSpeed conquered the digital landscape so decisively while thousands of equally ambitious creators stalled at modest subscriber counts, you have to understand the hidden architecture governing entertainment in the 2020s. Television once relied on..."
+    },
+    {
+      "id": "sec-9",
+      "part": "PART II: The Content Engine, Music, and Personality",
+      "title": "Chapter 6: The Content \u2014 Gaming, IRL Streams, and Global Tours",
+      "wordCount": 2524,
+      "excerpt": "The Evolution of Content Speed's content has undergone a remarkable evolution since his earliest streams. What began as pure gaming content \u2014 NBA 2K, Fortnite, Valorant \u2014 gradually expanded into something much broader and more ambitious. The trajectory mirrors the evolution of..."
+    },
+    {
+      "id": "sec-10",
+      "part": "PART II: The Content Engine, Music, and Personality",
+      "title": "Chapter 7: Music Career \u2014 From \"World Cup\" to the FIFA World Cup Closing Ceremony",
+      "wordCount": 2318,
+      "excerpt": "The First Steps Every streamer, at some point, faces the question: what else can I do? For some, the answer is merchandising. For others, it is acting, or brand partnerships, or investing. For IShowSpeed, the answer was music. And like everything else..."
+    },
+    {
+      "id": "sec-11",
+      "part": "PART II: The Content Engine, Music, and Personality",
+      "title": "Chapter 8: Personality and Style \u2014 What Makes Speed, Speed",
+      "wordCount": 2167,
+      "excerpt": "The Energy There is no polite way to describe the energy that IShowSpeed brings to his content, so let us be impolite about it: it is overwhelming. It is loud, physical, intense, and relentless. When Speed is on screen, there is no..."
+    },
+    {
+      "id": "sec-12",
+      "part": "PART II: The Content Engine, Music, and Personality",
+      "title": "Chapter 9: The Unbroken Camera \u2014 Live Production, Crew, and the Art of Improvisation",
+      "wordCount": 1245,
+      "excerpt": "The Invisible Machinery Behind Spontaneous Chaos To the casual viewer watching on a laptop or phone screen, an IShowSpeed livestream looks gloriously effortless \u2014 a young man walking freely down a crowded avenue, laughing with locals, breaking into a sudden sprint, dodging..."
+    },
+    {
+      "id": "sec-13",
+      "part": "PART III: Trial by Fire and Cultural Gravity",
+      "title": "Chapter 10: Controversies and Challenges \u2014 Bans, Backlash, and Growth",
+      "wordCount": 2883,
+      "excerpt": "The Price of Being Unfiltered Being IShowSpeed means being authentic. It means being unfiltered. It means saying what you think and doing what you feel in the moment, without the calculated restraint that most public figures employ. This authenticity is the foundation..."
+    },
+    {
+      "id": "sec-14",
+      "part": "PART III: Trial by Fire and Cultural Gravity",
+      "title": "Chapter 11: Impact on Internet Culture \u2014 How Speed Changed Streaming Forever",
+      "wordCount": 2432,
+      "excerpt": "The New Model of Entertainment IShowSpeed's impact on internet culture cannot be measured solely by his subscriber count or his view numbers. His influence is more fundamental than that: he has helped redefine what it means to be an entertainer in the..."
+    },
+    {
+      "id": "sec-15",
+      "part": "PART III: Trial by Fire and Cultural Gravity",
+      "title": "Chapter 12: Crossing Every Border \u2014 Europe, Asia, South America, and Africa",
+      "wordCount": 1272,
+      "excerpt": "The World Beyond the English Algorithm For most of digital media history, American entertainment operated on a comfortable assumption: success meant conquering New York, Los Angeles, Chicago, London, and maybe Toronto. International audiences were treated as a pleasant bonus trailing quietly behind..."
+    },
+    {
+      "id": "sec-16",
+      "part": "PART III: Trial by Fire and Cultural Gravity",
+      "title": "Chapter 13: Famous Quotes \u2014 62 Iconic Speed Quotes with Context",
+      "wordCount": 781,
+      "excerpt": "IShowSpeed's greatest gift may not be his energy, his humor, or his fearlessness. It may be his words. Speed talks a lot \u2014 hours upon hours of livestreamed speech, millions of words spoken into a camera over the course of years. And..."
+    },
+    {
+      "id": "sec-17",
+      "part": "PART IV: The Riyadh Embrace and the Global Phenomenon",
+      "title": "Chapter 14: The Riyadh Embrace",
+      "wordCount": 1563,
+      "excerpt": "The streets of Jakarta never stood a chance. When IShowSpeed landed in Indonesia in the fall of 2024, he knew he was popular. He had watched the view counts climb, the clips spread, the comment sections fill with languages he couldn't read..."
+    },
+    {
+      "id": "sec-18",
+      "part": "PART IV: The Riyadh Embrace and the Global Phenomenon",
+      "title": "Chapter 15: The Dream That Keeps Running",
+      "wordCount": 1983,
+      "excerpt": "The airport terminal in Riyadh was still ringing with the sound of his own screaming when Speed realized the night wasn't over. He had been awake for the better part of thirty-six hours \u2014 cameras, flights, handshakes, that meeting, that meeting \u2014..."
+    },
+    {
+      "id": "sec-19",
+      "part": "PART IV: The Riyadh Embrace and the Global Phenomenon",
+      "title": "Chapter 16: The Hundred Million Club",
+      "wordCount": 1674,
+      "excerpt": "The first time the number appeared on his phone, he thought it was a glitch. He was in a hotel room in Singapore, three hours removed from a meet-and-greet that had left his hands numb from shaking, and he had been scrolling..."
+    },
+    {
+      "id": "sec-20",
+      "part": "PART IV: The Riyadh Embrace and the Global Phenomenon",
+      "title": "Chapter 17: The Architecture of Forever",
+      "wordCount": 2799,
+      "excerpt": "The plane touched down in Doha at 3:47 in the morning, and Darren Watkins Jr. was already live. Not planned. Not scheduled. He had simply looked out the window during the descent, seen the city glittering like a circuit board against the..."
+    },
+    {
+      "id": "sec-21",
+      "part": "PART IV: The Riyadh Embrace and the Global Phenomenon",
+      "title": "Chapter 18: The Weight of a Crown",
+      "wordCount": 2234,
+      "excerpt": "The Tokyo sun rose over Shibuya like it was announcing something. Speed watched it from the suite window, his face still puffy from the night before, the ghost of his mother's voice still warm in his chest. He had streamed for two..."
+    },
+    {
+      "id": "sec-22",
+      "part": "PART V: World Stages, Legacy, and the Unfinished Horizon",
+      "title": "Chapter 19: The Tomorrow That Blew Their Minds",
+      "wordCount": 1552,
+      "excerpt": "He was true to his word. At noon the next day, the stream went live, and he was sitting in a plain white room with a black hoodie on, no props, no music, no chaos. That alone was enough to make the..."
+    },
+    {
+      "id": "sec-23",
+      "part": "PART V: World Stages, Legacy, and the Unfinished Horizon",
+      "title": "Chapter 20: The Aftermath and the Album",
+      "wordCount": 1220,
+      "excerpt": "The final leg of the tour was a sprint to the finish, a blur of confetti and sore throats and a feeling that something monumental was being forged in real time. Paris was a love letter written in strobe lights; he performed..."
+    },
+    {
+      "id": "sec-24",
+      "part": "PART V: World Stages, Legacy, and the Unfinished Horizon",
+      "title": "Chapter 21: The Silence After the Scream",
+      "wordCount": 2594,
+      "excerpt": "The Roman morning came in through the window like an uninvited guest with too much to say. Darren woke to the sound of church bells\u2014not the twitchy, pixelated sound of a stream notification, but the actual, resonant bonging of bells that had..."
+    },
+    {
+      "id": "sec-25",
+      "part": "PART V: World Stages, Legacy, and the Unfinished Horizon",
+      "title": "Chapter 22: Legacy and Future \u2014 Where He's Headed Next",
+      "wordCount": 2366,
+      "excerpt": "A Legacy in Progress To write about legacy is to write about the past \u2014 about what has been accomplished and how it will be remembered. But IShowSpeed's career is not a finished work. He is twenty-one years old. He has been..."
+    },
+    {
+      "id": "sec-26",
+      "part": "PART V: World Stages, Legacy, and the Unfinished Horizon",
+      "title": "Chapter 23: The Speed Economy \u2014 Merchandise, Baller League, Wrestling, and Media Power",
+      "wordCount": 881,
+      "excerpt": "From Solo Creator to Multi-Platform Enterprise For decades, the word \"media company\" conjured images of glass skyscrapers in Midtown Manhattan, marble lobbies in Burbank, thousands of salaried staff, and endless quarterly conference calls. In the creator economy of the 2020s, a single..."
+    },
+    {
+      "id": "sec-27",
+      "part": "PART V: World Stages, Legacy, and the Unfinished Horizon",
+      "title": "Chapter 24: Voices of the Stadium \u2014 Fans, Creators, and Journalists on the Rise",
+      "wordCount": 1185,
+      "excerpt": "The Three Lenses of a Phenomenon No single narrator holds the entire truth about a public figure whose reach stretches across half the globe. Stand at three different points around the same IShowSpeed event, and you hear three startlingly distinct stories \u2014..."
+    },
+    {
+      "id": "sec-28",
+      "part": "PART V: World Stages, Legacy, and the Unfinished Horizon",
+      "title": "Chapter 25: The Craft of Endurance \u2014 Health, Rest, and Growing Up Under Floodlights",
+      "wordCount": 773,
+      "excerpt": "The Hidden Bill of Maximum Volume Watch an athlete sprint a full four hundred meters around a track, and you instinctively understand why they slump forward afterward gasping for air, legs burning with lactic acid. Watch a live streamer pour that exact..."
+    },
+    {
+      "id": "sec-29",
+      "part": "PART V: World Stages, Legacy, and the Unfinished Horizon",
+      "title": "Chapter 26: Epilogue \u2014 At Full Velocity",
+      "wordCount": 871,
+      "excerpt": "Two Images Side by Side Close your eyes and place two photographs gently beside each other on a wooden desk. In the first photograph, the lighting is muddy blue and grainy. A teenager sits hunched inside a cramped bedroom far from any..."
+    },
+    {
+      "id": "sec-30",
+      "part": "APPENDICES AND BACK MATTER",
+      "title": "Appendix A: Timeline of Key Milestones (2005\u20132026)",
+      "wordCount": 842,
+      "excerpt": "Childhood and Foundations (2005\u20132019) January 21, 2005: Darren Jason Watkins Jr. is born in Cincinnati, Ohio, later growing up primarily in the Bond Hill neighborhood. Family heritage includes his great-grandfather Harold Watkins, who made history in 1988 as the first African-American fire..."
+    },
+    {
+      "id": "sec-31",
+      "part": "APPENDICES AND BACK MATTER",
+      "title": "Appendix B: Glossary of Streaming and Speed Culture",
+      "wordCount": 433,
+      "excerpt": "Algorithm: The automated recommendation software powering platforms such as YouTube and TikTok that selects which videos, clips, and broadcasts appear before individual users based on watch duration, replays, comments, shares, and emotional engagement. Bonded Cellular Rig: A portable streaming backpack combining multiple..."
+    },
+    {
+      "id": "sec-32",
+      "part": "BACK MATTER",
+      "title": "Selected Bibliography and Public Sources",
+      "wordCount": 354,
+      "excerpt": "Selected public sources, media reports, platform records, and cultural archives informed the historical milestones and commentary in this independent biography: 1. YouTube Channel Records \u2014 IShowSpeed (@IShowSpeed), public subscriber milestones, upload archive, and live-stream broadcasts (2016\u20132026), including \"EARLY STREAM!\" (December 29, 2021)..."
+    },
+    {
+      "id": "sec-33",
+      "part": "BACK MATTER",
+      "title": "About the Author",
+      "wordCount": 128,
+      "excerpt": "Walusimbi Leon is a software developer, self-publishing author, and the founder of SGSS. SGSS began as a self-help initiative for spiritual growth and has grown into a parent brand for Discord games, web and mobile apps, and entertainment media, including books, audiobooks,..."
+    },
+    {
+      "id": "sec-34",
+      "part": "BACK MATTER",
+      "title": "Also by Walusimbi Leon",
+      "wordCount": 21,
+      "excerpt": "Also by Walusimbi Leon The Architect's Labyrinth https://www.amazon.com/dp/B0HRS67BV8 The Life of Jeffrey Preston Bezos: Expanded Edition https://www.amazon.com/dp/B0HV516HSG..."
+    },
+    {
+      "id": "sec-35",
+      "part": "BACK MATTER",
+      "title": "Thank You for Reading",
+      "wordCount": 91,
+      "excerpt": "Thank You for Reading If you enjoyed this book, I'd be grateful if you left an honest review on Amazon. Even a sentence or two helps other readers find it, and I read every one. Want more? Find all my books on..."
+    }
+  ]
+}

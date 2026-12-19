@@ -1,0 +1,6 @@
+{
+  "name": "The Life of IShowSpeed — Publishing Edition",
+  "description": "Expanded 50,000+ word biography of Darren Watkins Jr. (IShowSpeed) by Walusimbi Leon, complete with manuscript, cover art, Kokoro TTS audiobook parts, YouTube metadata, and automated video workflow.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
